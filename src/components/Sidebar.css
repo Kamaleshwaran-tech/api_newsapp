@@ -1,0 +1,105 @@
+.container {
+  display: flex;
+}
+
+
+.sidebar {
+  background: #1a1a1a;
+  color: #fff;
+  height: 100vh;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  position: fixed;
+  left: 0;
+  top: 0;
+}
+
+
+.top_section {
+  display: flex;
+  align-items: center;
+  padding: 20px 15px;
+  justify-content: space-between;
+}
+
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+
+.bars {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+
+.search {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+}
+
+
+.search_icon {
+  font-size: 16px;
+  margin-right: 10px;
+}
+
+
+.search input {
+  border: none;
+  outline: none;
+  padding: 5px;
+  border-radius: 4px;
+}
+
+
+.menu_items {
+  margin-top: 10px;
+}
+
+
+.link {
+  display: flex;
+  align-items: center;
+  color: #fff;
+  padding: 12px 15px;
+  gap: 15px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+
+.link:hover {
+  background: #333;
+}
+
+
+.link.active {
+  background: #555;
+}
+
+
+.icon {
+  font-size: 18px;
+}
+
+
+.link_text {
+  font-size: 16px;
+}
+
+
+.main_content {
+  flex: 1;
+  margin-left: 240px; /* Matches open sidebar width */
+  padding: 20px;
+  transition: margin-left 0.3s ease;
+}
+
+
+.sidebar[style*="72px"] ~ .main_content {
+  margin-left: 72px; /* Matches collapsed sidebar width */
+}
